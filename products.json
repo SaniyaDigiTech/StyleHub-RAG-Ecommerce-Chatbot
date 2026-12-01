@@ -1,0 +1,206 @@
+[
+  {
+    "product_id": "P001",
+    "name": "Red Floral Midi Dress",
+    "category": "Dresses",
+    "description": "Elegant red floral midi dress suitable for casual outings and parties. Lightweight and comfortable.",
+    "color": "Red",
+    "sizes": {
+      "S": 5,
+      "M": 8,
+      "L": 4,
+      "XL": 2
+    },
+    "price": 1499,
+    "discount": 10,
+    "material": "Cotton",
+    "image": "Images/1-Red Floral Midi Dress.jpg"
+  },
+  {
+    "product_id": "P002",
+    "name": "Black Elegant Dress",
+    "category": "Dresses",
+    "description": "Classic black dress suitable for formal events and evening parties.",
+    "color": "Black",
+    "sizes": {
+      "S": 3,
+      "M": 5,
+      "L": 6,
+      "XL": 2
+    },
+    "price": 1999,
+    "discount": 15,
+    "material": "Polyester",
+    "image": "Images/2-Black Elegant Dress.jpg"
+  },
+  {
+    "product_id": "P003",
+    "name": "Blue Casual Maxi Dress",
+    "category": "Dresses",
+    "description": "Comfortable blue maxi dress perfect for summer outings and everyday wear.",
+    "color": "Blue",
+    "sizes": {
+      "S": 4,
+      "M": 7,
+      "L": 3,
+      "XL": 5
+    },
+    "price": 1799,
+    "discount": 5,
+    "material": "Rayon",
+    "image": "Images/3-Blue Casual Maxi Dress.jpg"
+  },
+  {
+    "product_id": "P004",
+    "name": "White Summer Dress",
+    "category": "Dresses",
+    "description": "Simple white summer dress with a comfortable fit for casual occasions.",
+    "color": "White",
+    "sizes": {
+      "S": 6,
+      "M": 4,
+      "L": 5,
+      "XL": 3
+    },
+    "price": 1299,
+    "discount": 0,
+    "material": "Cotton",
+    "image": "Images/4-White Summer Dress.jpg"
+  },
+  {
+    "product_id": "P005",
+    "name": "Pink Party Dress",
+    "category": "Dresses",
+    "description": "Stylish pink party dress designed for celebrations and special occasions.",
+    "color": "Pink",
+    "sizes": {
+      "S": 2,
+      "M": 5,
+      "L": 3,
+      "XL": 1
+    },
+    "price": 2499,
+    "discount": 20,
+    "material": "Georgette",
+    "image": "Images/5-Pink Party Dress.jpg"
+  },
+  {
+    "product_id": "P006",
+    "name": "Red Casual Top",
+    "category": "Tops",
+    "description": "Trendy red casual top suitable for daily wear and casual styling.",
+    "color": "Red",
+    "sizes": {
+      "S": 5,
+      "M": 6,
+      "L": 4,
+      "XL": 2
+    },
+    "price": 799,
+    "discount": 5,
+    "material": "Cotton",
+    "image": "Images/6-Red Casual Top.jpg"
+  },
+  {
+    "product_id": "P007",
+    "name": "White Crop Top",
+    "category": "Tops",
+    "description": "Minimal white crop top that pairs well with jeans and skirts.",
+    "color": "White",
+    "sizes": {
+      "S": 7,
+      "M": 4,
+      "L": 5,
+      "XL": 3
+    },
+    "price": 599,
+    "discount": 10,
+    "material": "Cotton",
+    "image": "Images/7-White Crop Top.jpg"
+  },
+  {
+    "product_id": "P008",
+    "name": "Black Oversized T-Shirt",
+    "category": "Tops",
+    "description": "Comfortable black oversized t-shirt with a modern casual style.",
+    "color": "Black",
+    "sizes": {
+      "S": 4,
+      "M": 8,
+      "L": 6,
+      "XL": 5
+    },
+    "price": 699,
+    "discount": 0,
+    "material": "Cotton",
+    "image": "Images/8-Black Oversized T-Shirt.jpg"
+  },
+  {
+    "product_id": "P009",
+    "name": "Blue Denim Jeans",
+    "category": "Jeans",
+    "description": "Classic blue denim jeans suitable for everyday fashion.",
+    "color": "Blue",
+    "sizes": {
+      "S": 2,
+      "M": 5,
+      "L": 7,
+      "XL": 3
+    },
+    "price": 1599,
+    "discount": 10,
+    "material": "Denim",
+    "image": "Images/9-Blue Denim Jeans.jpg"
+  },
+  {
+    "product_id": "P010",
+    "name": "Black Skinny Jeans",
+    "category": "Jeans",
+    "description": "Black skinny jeans with a stylish slim fit and comfortable fabric.",
+    "color": "Black",
+    "sizes": {
+      "S": 3,
+      "M": 4,
+      "L": 5,
+      "XL": 2
+    },
+    "price": 1899,
+    "discount": 15,
+    "material": "Denim",
+    "image": "Images/10-Black Skinny Jeans.jpg"
+  },
+  {
+    "product_id": "P011",
+    "name": "Yellow Casual Top",
+    "category": "Tops",
+    "description": "Bright yellow casual top suitable for summer and everyday outfits.",
+    "color": "Yellow",
+    "sizes": {
+      "S": 4,
+      "M": 6,
+      "L": 3,
+      "XL": 2
+    },
+    "price": 899,
+    "discount": 5,
+    "material": "Linen",
+    "image": "Images/11-Yellow Casual Top.jpg"
+  },
+  {
+    "product_id": "P012",
+    "name": "Green Floral Dress",
+    "category": "Dresses",
+    "description": "Beautiful green floral dress with a comfortable design for outdoor events.",
+    "color": "Green",
+    "sizes": {
+      "S": 3,
+      "M": 4,
+      "L": 6,
+      "XL": 2
+    },
+    "price": 1699,
+    "discount": 10,
+    "material": "Viscose",
+    "image": "Images/12-Green Floral Dress.jpg"
+  }
+]
